@@ -1,16 +1,21 @@
-## Hi there 👋
+# Hi, I'm Jeyatheswaran Kirushanthan 
 
-<!--
-**kirushanthan2004/Kirushanthan2004** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am a second-year **Mechanical Engineering** undergraduate at the **South Eastern University of Sri Lanka**, focused on **mechatronics and humanoid robotics**.
 
-Here are some ideas to get you started:
+## About Me
+- Building DIY robotics and mechatronics hardware from scratch.
+- Seeking a **2-month Robotics / Mechatronics Internship in India** (Bengaluru, Chennai, or Hyderabad) for **April–May 2027**.
+- Passionate about combining mechanical CAD design with C++ control code.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Technical Skills
+- **CAD & Design:** SolidWorks, FreeCAD, Autodesk Fusion 360, Onshape
+- **Programming:** C++ (CLion, VS Code)
+- **Interests:** Humanoid Robotics, Actuators, Control Systems
+
+## Featured Projects
+- **Multi-DOF Humanoid Robotic Hand** — Designed with BLDC motors and rod connections instead of tendons.
+- **Micro Electromagnetic Linear Actuator** — Built using copper coils, neodymium magnets, and aluminum parts.
+
+## Connect With Me
+- LinkedIn: [https://www.linkedin.com/in/jeyatheeswaran-kirushanthan-288a503b0?utm_source=share_via&utm_content=profile&utm_medium=member_ios]
+- Email: [jeyamkiru@gmail.com]
